@@ -2,9 +2,11 @@
   "permissions": {
     "allow": [
       "Bash(npx prisma:*)",
-      "Bash(timeout:*)"
+      "Bash(timeout:*)",
+      "Bash(npm install:*)"
     ],
     "deny": [],
     "ask": []
-  }
+  },
+  "outputStyle": "Learning"
 }
